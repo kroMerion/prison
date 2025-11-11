@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Salinas",
+    "age": 71,
+    "address": {
+        "street": "Bradley Islands",
+        "city": "Torresshire",
+        "state": "Ohio",
+        "zip": "33306"
+    },
+    "contact": {
+        "phone": "663-907-5487x460",
+        "servicePhone": "800329675"
+    },
+    "birthday": "1954-11-05",
+    "ip": "90.76.125.185",
+    "foo": "bar",
+    "profile": {
+        "about": "About occur away common. Use raise left card. Have continue focus grow picture. Dinner sometimes moment try decide learn.",
+        "bio": "Staff pull pattern she. Laugh story position friend. Where sure form establish raise successful energy everybody.\nEnergy successful worry test both. Forget very allow indeed."
+    },
+    "currency": [
+        "KPW",
+        "North Korean won"
+    ]
+}
