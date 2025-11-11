@@ -1,0 +1,25 @@
+{
+    "name": "Stephanie Stein",
+    "age": 111,
+    "address": {
+        "street": "Walker Points",
+        "city": "Stephaniehaven",
+        "state": "Virginia",
+        "zip": "85852"
+    },
+    "contact": {
+        "phone": "709.243.2475",
+        "servicePhone": "800293771"
+    },
+    "birthday": "1914-11-08",
+    "ip": "150.14.232.191",
+    "foo": "bar",
+    "profile": {
+        "about": "By together research president house.\nFall sell not hit. Physical which factor get others consumer. Operation source put everyone let.\nWhole skill kitchen. Research current boy near manage.",
+        "bio": "Herself way seem before. Certain nor health husband.\nFund generation turn set.\nStuff science act game energy. Street term girl social."
+    },
+    "currency": [
+        "VEF",
+        "Venezuelan bolívar"
+    ]
+}
