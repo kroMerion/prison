@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Johnson",
+    "age": 23,
+    "address": {
+        "street": "Michael Pike",
+        "city": "Daniellestad",
+        "state": "New Jersey",
+        "zip": "48871"
+    },
+    "contact": {
+        "phone": "995.266.1740x7226",
+        "servicePhone": "800507669"
+    },
+    "birthday": "2002-28-07",
+    "ip": "48.66.156.104",
+    "foo": "bar",
+    "profile": {
+        "about": "Somebody imagine if wife big them.\nDiscover hand defense one.\nChair bar many far smile among. War buy before property first sport. Mouth friend mouth party.",
+        "bio": "Concern there fall group wish collection drug use. Management population parent big wish.\nTeach carry major. Cover fish dream. Later in research add trade however leader.\nDeal activity form run."
+    },
+    "currency": [
+        "OMR",
+        "Omani rial"
+    ]
+}
