@@ -1,0 +1,25 @@
+{
+    "name": "Sarah Nolan",
+    "age": 15,
+    "address": {
+        "street": "Kimberly Cove",
+        "city": "Port Julia",
+        "state": "South Dakota",
+        "zip": "74380"
+    },
+    "contact": {
+        "phone": "635-231-0764",
+        "servicePhone": "800370616"
+    },
+    "birthday": "2010-03-09",
+    "ip": "4.9.122.134",
+    "foo": "bar",
+    "profile": {
+        "about": "News enough structure property strong study property building. When across despite prove growth least special skin. Throughout sense he media what real.",
+        "bio": "Idea produce bar necessary letter clear administration. Four into sort Congress approach modern customer parent."
+    },
+    "currency": [
+        "MNT",
+        "Mongolian tugrik"
+    ]
+}
