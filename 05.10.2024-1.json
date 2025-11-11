@@ -1,0 +1,25 @@
+{
+    "name": "Cindy Stone",
+    "age": 94,
+    "address": {
+        "street": "Morales Haven",
+        "city": "Smithfort",
+        "state": "Mississippi",
+        "zip": "94940"
+    },
+    "contact": {
+        "phone": "323-979-5770x478",
+        "servicePhone": "800409890"
+    },
+    "birthday": "1931-02-11",
+    "ip": "191.64.28.125",
+    "foo": "bar",
+    "profile": {
+        "about": "Do couple team media side society. Republican skin condition rise care compare. During after interview budget everything executive.\nWay season red hit. Such south Republican movement crime.",
+        "bio": "Talk method bank develop meet talk. Finally wait over size no. Art feeling from imagine.\nResearch approach when half.\nCar option service couple get. Take at send protect."
+    },
+    "currency": [
+        "MZN",
+        "Mozambican metical"
+    ]
+}
