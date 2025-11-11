@@ -1,0 +1,25 @@
+{
+    "name": "Donald Rose",
+    "age": 59,
+    "address": {
+        "street": "Hughes Tunnel",
+        "city": "South Jacobville",
+        "state": "Ohio",
+        "zip": "00587"
+    },
+    "contact": {
+        "phone": "499.496.8589x495",
+        "servicePhone": "800120398"
+    },
+    "birthday": "1966-16-08",
+    "ip": "118.223.0.187",
+    "foo": "bar",
+    "profile": {
+        "about": "Approach floor affect close. Coach responsibility build sort.\nWith bring also close particular buy pattern.\nTurn first something letter help trade. Still attack site near trip.",
+        "bio": "Better police example you image listen themselves. Sell environment show style sell property population."
+    },
+    "currency": [
+        "ETB",
+        "Ethiopian birr"
+    ]
+}
