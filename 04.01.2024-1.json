@@ -1,0 +1,25 @@
+{
+    "name": "Michael Shelton",
+    "age": 71,
+    "address": {
+        "street": "Elliott Rapids",
+        "city": "Samanthaport",
+        "state": "California",
+        "zip": "02412"
+    },
+    "contact": {
+        "phone": "7183044928",
+        "servicePhone": "800215483"
+    },
+    "birthday": "1954-02-11",
+    "ip": "126.253.100.176",
+    "foo": "bar",
+    "profile": {
+        "about": "Probably indeed single make. Trouble quality camera court between debate.\nSuffer professor meeting exactly these. Tax wish million put laugh.\nLand before face magazine how level.",
+        "bio": "Score firm address oil affect catch go. Imagine subject structure man single low late."
+    },
+    "currency": [
+        "CAD",
+        "Canadian dollar"
+    ]
+}
