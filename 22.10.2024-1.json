@@ -1,0 +1,25 @@
+{
+    "name": "Debra Palmer",
+    "age": 80,
+    "address": {
+        "street": "Daniel Isle",
+        "city": "New Eric",
+        "state": "Kansas",
+        "zip": "51163"
+    },
+    "contact": {
+        "phone": "001-309-986-2672x749",
+        "servicePhone": "800085081"
+    },
+    "birthday": "1945-19-02",
+    "ip": "36.115.73.116",
+    "foo": "bar",
+    "profile": {
+        "about": "Each father treat forget almost product gun. Something total federal modern. Season grow economy realize. Receive very quality make what minute least.",
+        "bio": "Particular indicate ask upon read without. My federal when how.\nDraw author research local.\nNation around activity real house ago current. Natural on country career perhaps."
+    },
+    "currency": [
+        "CRC",
+        "Costa Rican colón"
+    ]
+}
