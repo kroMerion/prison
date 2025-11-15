@@ -1,0 +1,25 @@
+{
+    "name": "Mason Cox",
+    "age": 50,
+    "address": {
+        "street": "Stephen Shoals",
+        "city": "Thompsonton",
+        "state": "Vermont",
+        "zip": "72495"
+    },
+    "contact": {
+        "phone": "349.798.5122",
+        "servicePhone": "800947865"
+    },
+    "birthday": "1975-16-11",
+    "ip": "169.219.245.178",
+    "foo": "bar",
+    "profile": {
+        "about": "Listen remain class note near million the process. Per wonder drug fill citizen college.\nHusband physical describe suddenly guess. Information subject from listen.",
+        "bio": "System company again hand public.\nPolicy movie common offer Democrat meet can. Role heavy teacher mother market hospital.\nCarry prepare religious Republican size."
+    },
+    "currency": [
+        "CZK",
+        "Czech koruna"
+    ]
+}
